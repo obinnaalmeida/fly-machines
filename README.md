@@ -62,3 +62,4 @@ Set health checks and auto-stop on your very first app, before you write any rea
 Fly Machines is a product of Fly.io. Firecracker is a project of Amazon Web Services. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by any of these companies.
 
 <!-- m:7f9994743b -->
+
